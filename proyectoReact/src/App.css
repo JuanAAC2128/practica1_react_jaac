@@ -1,0 +1,55 @@
+/* ===== Página principal ===== */
+.pagina {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #eef2ff;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+/* ===== Tarjeta ===== */
+.tarjeta {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 30px 24px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.15);
+  border-top: 5px solid #6366f1;
+}
+
+/* ===== Título ===== */
+.tarjeta h1 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #6366f1;
+  margin-bottom: 14px;
+}
+
+/* ===== Foto de perfil ===== */
+.foto-perfil {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 18px auto;
+  border: 4px solid #6366f1;
+}
+
+/* ===== Info ===== */
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.info p {
+  font-size: 14px;
+  color: #555;
+}
+
+.info p strong {
+  color: #6366f1;
+}
