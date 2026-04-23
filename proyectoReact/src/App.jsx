@@ -1,30 +1,46 @@
-import "./App.css";
+import './App.css';
+import Tarjeta from './Tarjeta';
 
 function App() {
-  const nombre = "Juan";
-  const carrera = "Ingeniería en Sistemas";
-  const edad = 20;
 
-  const mensaje = edad >= 18 ? "Eres Mayor de edad" : "Eres Menor de edad";
+  // Arreglo de objetos
+  const personas = [
+    {
+      nombre: "Ana",
+      carrera: "Ingeniería en Software",
+      edad: 22,
+      imagen: "https://randomuser.me/api/portraits/women/44.jpg"
+    },
+    {
+      nombre: "Carlos",
+      carrera: "Ingeniería en Sistemas",
+      edad: 28,
+      imagen: "https://randomuser.me/api/portraits/men/32.jpg"
+    },
+    {
+      nombre: "Luis",
+      carrera: "Informática",
+      edad: 17,
+      imagen: "https://randomuser.me/api/portraits/men/65.jpg"
+    }
+  ];
 
   return (
-    <div className="pagina">
-      <div className="tarjeta">
-        <h1>Mi perfil</h1>
+    <div className="contenedor">
 
-        <img
-          src="/images/Foto perfil.jpg"
-          alt="Mi foto"
-          className="foto-perfil"
-        />
+      {
+        // Ciclo con map
+        personas.map((persona, index) => (
+          <Tarjeta
+            key={index}
+            nombre={persona.nombre}
+            carrera={persona.carrera}
+            edad={persona.edad}
+            imagen={persona.imagen}
+          />
+        ))
+      }
 
-        <div className="info">
-          <p><strong>Nombre:</strong> {nombre}</p>
-          <p><strong>Carrera:</strong> {carrera}</p>
-          <p><strong>Edad:</strong> {edad}</p>
-          <p>{mensaje}</p>
-        </div>
-      </div>
     </div>
   );
 }
